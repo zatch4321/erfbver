@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Added styles for hero slide background */
+.hero-slide-background {
+  background-size: cover;
+  background-position: center;
+}
